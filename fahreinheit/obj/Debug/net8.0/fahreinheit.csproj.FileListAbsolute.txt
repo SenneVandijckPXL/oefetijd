@@ -1,0 +1,14 @@
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\fahreinheit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\fahreinheit.AssemblyInfoInputs.cache
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\fahreinheit.AssemblyInfo.cs
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\fahreinheit.csproj.CoreCompileInputs.cache
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\bin\Debug\net8.0\fahreinheit.exe
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\bin\Debug\net8.0\fahreinheit.deps.json
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\bin\Debug\net8.0\fahreinheit.runtimeconfig.json
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\bin\Debug\net8.0\fahreinheit.dll
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\bin\Debug\net8.0\fahreinheit.pdb
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\fahreinheit.dll
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\refint\fahreinheit.dll
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\fahreinheit.pdb
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\fahreinheit.genruntimeconfig.cache
+C:\Users\senne\source\repos\fahreinheit\fahreinheit\obj\Debug\net8.0\ref\fahreinheit.dll
